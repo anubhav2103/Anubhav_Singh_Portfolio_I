@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aishan.ai — Premium Digital Services</title>
+  <meta name="description" content="Aishan.ai builds world-class websites, mobile apps and portfolios. 10+ years of expertise by Anubhav Singh." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- Particles background -->
+<div id="particles"></div>
+<!-- Cursor glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-dot"></div>
+      <span>Aishan.ai</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact" class="btn btn-primary nav-cta">Get Started <span class="btn-icon">→</span></a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#services">Services</a>
+  <a href="#about">About</a>
+  <a href="#process">Process</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#contact">Contact</a>
+</div>
+<div class="overlay" id="overlay"></div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="home">
+  <div class="hero-bg-gradient"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><span class="hero-badge-dot"></span> Available for new projects</div>
+      <h1 class="hero-title">
+        We Build Digital<br>
+        Products That<br>
+        <span class="grad">Actually Deliver</span>
+      </h1>
+      <p class="hero-description">
+        Aishan.ai creates high-performance websites, mobile apps, and stunning portfolios
+        that convert visitors into loyal customers. Founded by Anubhav Singh — 10+ years of expertise.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">Explore Services <span class="btn-icon">→</span></a>
+        <a href="#portfolio" class="btn btn-secondary">View Our Work</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-count="200">0+</div>
+          <div class="hero-stat-label">Projects Done</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-count="98">0%</div>
+          <div class="hero-stat-label">Satisfaction Rate</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-count="10">0+</div>
+          <div class="hero-stat-label">Years Experience</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-count="35">0</div>
+          <div class="hero-stat-label">Awards Won</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <div class="hero-dot"></div>
+          <div class="hero-dot"></div>
+          <div class="hero-dot"></div>
+          <div class="hero-card-url">aishan.ai/dashboard</div>
+        </div>
+        <div class="hero-card-body" id="codeBlock">
+          <div class="code-line"><span class="kw">const</span> <span class="fn">launch</span> = <span class="kw">async</span> () <span class="op">=&gt;</span> {</div>
+          <div class="code-line">&nbsp;&nbsp;<span class="kw">await</span> <span class="fn">design</span>(<span class="str">'pixel-perfect'</span>);</div>
+          <div class="code-line">&nbsp;&nbsp;<span class="kw">await</span> <span class="fn">build</span>({ stack: <span class="str">'modern'</span> });</div>
+          <div class="code-line">&nbsp;&nbsp;<span class="kw">await</span> <span class="fn">optimise</span>(<span class="str">'performance'</span>);</div>
+          <div class="code-line">&nbsp;&nbsp;<span class="kw">return</span> <span class="str">'🚀 live'</span>;</div>
+          <div class="code-line">};</div>
+          <div class="code-line"><span class="cm">// Powered by Aishan.ai</span><span class="code-cursor"></span></div>
+        </div>
+      </div>
+      <div class="hero-float" style="top:8%;right:-8px;">⚡ Fast Delivery</div>
+      <div class="hero-float" style="bottom:20%;left:-18px;">💎 Premium Quality</div>
+      <div class="hero-float" style="bottom:4%;right:12%;">🛡️ Secure &amp; Reliable</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MARQUEE ═══ -->
+<div class="trust-strip">
+  <div class="marquee-track">
+    <div class="marquee-item"><span class="marquee-dot"></span>React</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Next.js</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Node.js</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Flutter</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>React Native</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>TypeScript</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Figma</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>AWS</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Firebase</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>MongoDB</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>PostgreSQL</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Stripe</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>React</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Next.js</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Node.js</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Flutter</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>React Native</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>TypeScript</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Figma</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>AWS</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Firebase</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>MongoDB</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>PostgreSQL</div>
+    <div class="marquee-item"><span class="marquee-dot"></span>Stripe</div>
+  </div>
+</div>
+
+<!-- ═══ SERVICES ═══ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="text-center animate-on-scroll">
+      <div class="badge">What We Offer</div>
+      <h2 class="section-title">Services That <span class="highlight">Scale Your Business</span></h2>
+      <p class="section-subtitle">From concept to launch, we build digital products that stand out, perform, and grow.</p>
+    </div>
+    <div class="services-grid stagger-children animate-on-scroll">
+      <a href="website-creation.html" class="service-card tilt">
+        <div class="service-icon-wrap">🌐</div>
+        <h3>Website Creation</h3>
+        <p>Blazing-fast, SEO-optimised websites with stunning UX. E-commerce, SaaS dashboards, landing pages — built to convert and scale.</p>
+        <span class="service-link">Learn More <span class="btn-icon">→</span></span>
+      </a>
+      <a href="app-creation.html" class="service-card tilt">
+        <div class="service-icon-wrap">📱</div>
+        <h3>App Creation</h3>
+        <p>Native-quality mobile apps for iOS &amp; Android with React Native &amp; Flutter. From MVP to enterprise — ship in weeks, not months.</p>
+        <span class="service-link">Learn More <span class="btn-icon">→</span></span>
+      </a>
+      <a href="portfolio-creation.html" class="service-card tilt">
+        <div class="service-icon-wrap">✨</div>
+        <h3>Portfolio Creation</h3>
+        <p>Stand-out portfolio sites for developers, designers &amp; creatives. Interactive, memorable experiences that win clients and jobs.</p>
+        <span class="service-link">Learn More <span class="btn-icon">→</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-left animate-on-scroll slide-left">
+        <div class="about-image">🧑‍💻</div>
+        <div class="about-image-badge">
+          <div class="num">10+</div>
+          <div class="lbl">Years of<br>Excellence</div>
+        </div>
+      </div>
+      <div class="about-right animate-on-scroll slide-right">
+        <div class="badge">About Aishan.ai</div>
+        <h2 class="section-title">We Don't Just Build,<br>We <span class="highlight">Craft Experiences</span></h2>
+        <p class="about-text">Founded by Anubhuv Kumar, Aishan.ai combines technical mastery with creative vision. A decade of delivering digital products that matter — we've helped 200+ clients grow from zero to thriving.</p>
+        <p class="about-text">We obsess over performance, accessibility, and every micro-interaction. Your business goals are our north star. When you win, we win.</p>
+        <div class="about-features">
+          <span class="about-feature">React / Next.js</span>
+          <span class="about-feature">Node.js</span>
+          <span class="about-feature">Flutter</span>
+          <span class="about-feature">UI / UX Design</span>
+          <span class="about-feature">Cloud (AWS/GCP)</span>
+          <span class="about-feature">SEO &amp; Performance</span>
+          <span class="about-feature">AI Integration</span>
+        </div>
+        <a href="#contact" class="btn btn-primary">Work With Us <span class="btn-icon">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROCESS ═══ -->
+<section class="section" id="process">
+  <div class="container">
+    <div class="text-center animate-on-scroll">
+      <div class="badge">How We Work</div>
+      <h2 class="section-title">Our <span class="highlight">Simple 4-Step</span> Process</h2>
+      <p class="section-subtitle">Clear steps, fast timelines, zero surprises — from first call to launch day.</p>
+    </div>
+    <div class="process-steps stagger-children animate-on-scroll">
+      <div class="process-step">
+        <div class="process-step-number">1</div>
+        <h4>Discovery Call</h4>
+        <p>We dive into your goals, users, and constraints in a focused 30-min strategy session.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step-number">2</div>
+        <h4>Design &amp; Prototype</h4>
+        <p>High-fidelity Figma prototypes. You see and approve every interaction before code is written.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step-number">3</div>
+        <h4>Build &amp; Test</h4>
+        <p>Agile sprint development with weekly demos. Rigorous QA on real devices and browsers.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-step-number">4</div>
+        <h4>Launch &amp; Support</h4>
+        <p>We deploy, monitor, and provide 30 days of post-launch support. You're never alone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PORTFOLIO ═══ -->
+<section class="section" id="portfolio">
+  <div class="container">
+    <div class="text-center animate-on-scroll">
+      <div class="badge">Our Work</div>
+      <h2 class="section-title">Projects We're <span class="highlight">Proud Of</span></h2>
+      <p class="section-subtitle">A curated selection of work across web, mobile, and portfolio design.</p>
+    </div>
+    <div class="portfolio-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="app">Mobile App</button>
+      <button class="filter-btn" data-filter="portfolio">Portfolio</button>
+    </div>
+    <div class="portfolio-grid stagger-children animate-on-scroll">
+      <div class="portfolio-item" data-category="web">
+        <div class="portfolio-item-bg" style="background:linear-gradient(135deg,#6c5ce7 0%,#00cec9 100%)"></div>
+        <span class="portfolio-item-tag">E-Commerce</span>
+        <div class="portfolio-item-overlay">
+          <h4>LuxeShop Platform</h4>
+          <p>50K+ monthly users · React + Node.js</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="app">
+        <div class="portfolio-item-bg" style="background:linear-gradient(135deg,#fd79a8 0%,#6c5ce7 100%)"></div>
+        <span class="portfolio-item-tag">Mobile App</span>
+        <div class="portfolio-item-overlay">
+          <h4>FitTrack Pro</h4>
+          <p>200K downloads · Flutter iOS/Android</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="web">
+        <div class="portfolio-item-bg" style="background:linear-gradient(135deg,#00cec9 0%,#a29bfe 100%)"></div>
+        <span class="portfolio-item-tag">SaaS</span>
+        <div class="portfolio-item-overlay">
+          <h4>Analytics Dashboard</h4>
+          <p>Real-time insights · Next.js + PostgreSQL</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="portfolio">
+        <div class="portfolio-item-bg" style="background:linear-gradient(135deg,#fdcb6e 0%,#e17055 100%)"></div>
+        <span class="portfolio-item-tag">Portfolio</span>
+        <div class="portfolio-item-overlay">
+          <h4>Creative Agency Site</h4>
+          <p>Award-winning · GSAP animations</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="app">
+        <div class="portfolio-item-bg" style="background:linear-gradient(135deg,#55efc4 0%,#00cec9 100%)"></div>
+        <span class="portfolio-item-tag">Booking App</span>
+        <div class="portfolio-item-overlay">
+          <h4>StyleBook Salon App</h4>
+          <p>3x bookings increase · React Native</p>
+        </div>
+      </div>
+      <div class="portfolio-item" data-category="web">
+        <div class="portfolio-item-bg" style="background:linear-gradient(135deg,#a29bfe 0%,#fd79a8 100%)"></div>
+        <span class="portfolio-item-tag">EdTech</span>
+        <div class="portfolio-item-overlay">
+          <h4>LearnSphere LMS</h4>
+          <p>10K students · Node.js + MongoDB</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="text-center animate-on-scroll">
+      <div class="badge">Client Stories</div>
+      <h2 class="section-title">Don't Take Our <span class="highlight">Word For It</span></h2>
+    </div>
+    <div class="testimonials-wrapper">
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Aishan.ai rebuilt our store in 3 weeks. Sales jumped 180% in month one. Every interaction feels premium — our customers constantly compliment the experience."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AR</div>
+            <div class="testimonial-info"><h5>Arjun Reddy</h5><p>Founder, LuxeShop</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Best investment I've made. My portfolio went from zero callbacks to 3 job offers in 2 weeks. The animations are genuinely jaw-dropping."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">PS</div>
+            <div class="testimonial-info"><h5>Priya Sharma</h5><p>Senior UX Designer</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"They delivered our fitness app 5 days early, fully tested on 4 device sizes. Code quality was exceptional — our CTO was genuinely impressed."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">KM</div>
+            <div class="testimonial-info"><h5>Kavya Mehta</h5><p>CEO, FitTrack</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Communication was outstanding throughout. They treated my small business like a Fortune 500 client. The website pays for itself every month."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">ST</div>
+            <div class="testimonial-info"><h5>Suresh Tiwari</h5><p>Owner, StyleBook Salon</p></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The dashboard they built handles 50K concurrent users without breaking a sweat. Scalability was built in from day one — no compromises."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RN</div>
+            <div class="testimonial-info"><h5>Ravi Nair</h5><p>CTO, Analytics Corp</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials-nav" id="testimonialsDots"></div>
+  </div>
+</section>
+
+<!-- ═══ PRICING ═══ -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="text-center animate-on-scroll">
+      <div class="badge">Pricing</div>
+      <h2 class="section-title">Transparent, <span class="highlight">Fair Pricing</span></h2>
+      <p class="section-subtitle">No hidden fees. No surprises. Pick the plan that matches your ambition.</p>
+    </div>
+    <div class="pricing-grid stagger-children animate-on-scroll">
+      <div class="pricing-card tilt">
+        <h4>Starter</h4>
+        <p class="pricing-desc">Perfect for individuals &amp; small businesses ready to go digital.</p>
+        <div class="pricing-price">₹9,999<span>/project</span></div>
+        <p class="pricing-period">One-time payment</p>
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> 5-page responsive website</li>
+          <li><span class="check">✓</span> SEO optimisation</li>
+          <li><span class="check">✓</span> Contact form integration</li>
+          <li><span class="check">✓</span> 3 design revisions</li>
+          <li><span class="check">✓</span> 15-day post-launch support</li>
+        </ul>
+        <a href="mailto:anubhuv007@gmail.com" class="btn btn-secondary">Get Started</a>
+      </div>
+      <div class="pricing-card featured tilt">
+        <span class="pricing-badge">Most Popular</span>
+        <h4>Professional</h4>
+        <p class="pricing-desc">For growing businesses and founders who demand the best.</p>
+        <div class="pricing-price">₹24,999<span>/project</span></div>
+        <p class="pricing-period">One-time payment</p>
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> 15-page website or mobile app</li>
+          <li><span class="check">✓</span> Custom animations &amp; interactions</li>
+          <li><span class="check">✓</span> CMS / Admin panel</li>
+          <li><span class="check">✓</span> Payment gateway integration</li>
+          <li><span class="check">✓</span> Unlimited revisions</li>
+          <li><span class="check">✓</span> 30-day post-launch support</li>
+        </ul>
+        <a href="mailto:anubhuv007@gmail.com" class="btn btn-primary">Get Started <span class="btn-icon">→</span></a>
+      </div>
+      <div class="pricing-card tilt">
+        <h4>Enterprise</h4>
+        <p class="pricing-desc">For scale-ups and large organisations with complex needs.</p>
+        <div class="pricing-price">Custom</div>
+        <p class="pricing-period">Tailored to your scope</p>
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> Full-stack web + mobile suite</li>
+          <li><span class="check">✓</span> AI feature integration</li>
+          <li><span class="check">✓</span> Dedicated project manager</li>
+          <li><span class="check">✓</span> SLA-backed delivery</li>
+          <li><span class="check">✓</span> 90-day ongoing support</li>
+        </ul>
+        <a href="mailto:anubhuv007@gmail.com" class="btn btn-secondary">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="cta-section" id="contact">
+  <div class="container">
+    <div class="cta-box animate-on-scroll scale-in">
+      <div class="badge" style="margin:0 auto 16px">Ready to Launch?</div>
+      <h2>Let's Build Something<br><span class="highlight">Extraordinary Together</span></h2>
+      <p>Drop us an email or call — we respond within 2 hours on business days. Your idea deserves the best execution.</p>
+      <div class="cta-buttons">
+        <a href="mailto:anubhuv007@gmail.com" class="btn btn-primary">Email Us <span class="btn-icon">→</span></a>
+        <a href="tel:+918580107544" class="btn btn-secondary">📞 +91 85801 07544</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:0">
+          <div class="nav-logo-dot"></div>
+          <span>Aishan.ai</span>
+        </a>
+        <p>Building digital products that drive real growth. 10+ years of expertise in web, mobile &amp; creative technology.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-link" aria-label="Dribbble">◓</a>
+          <a href="#" class="social-link" aria-label="GitHub">⌥</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="website-creation.html">Website Creation</a>
+        <a href="app-creation.html">App Development</a>
+        <a href="portfolio-creation.html">Portfolio Creation</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about">About Us</a>
+        <a href="#portfolio">Our Work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get in Touch</h4>
+        <a href="mailto:anubhuv007@gmail.com">anubhuv007@gmail.com</a>
+        <a href="tel:+918580107544">+91 85801 07544</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+      <div class="footer-bottom">
+      <span>© 2025 Aishan.ai. All rights reserved. Founded by Anubhav Singh.</span>
+      <span>Made with ❤️ in India</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
